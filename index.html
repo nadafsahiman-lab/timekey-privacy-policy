@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Time Key</title>
+<meta name="description" content="How the Time Key app lock handles your information.">
+<!--
+  BEFORE YOU HOST THIS PAGE
+  1. Replace every highlighted [placeholder]: developer name, contact email, website.
+  2. If you remove Firebase Analytics from the app, delete section 6 and the analytics rows/sentences.
+  3. If you remove AdMob, delete section 5 and the advertising rows/sentences.
+  4. Host it on a public URL (not a PDF, not behind a login) and paste that URL into Play Console.
+  This is a template written for the app as built. It is not legal advice.
+-->
+<style>
+  :root {
+    --bg: #f8fafd;
+    --surface: #edf2fa;
+    --text: #1f1f1f;
+    --muted: #444746;
+    --line: #d5dbe3;
+    --link: #0b57d0;
+    --mark-bg: #ffe08b;
+    --mark-fg: #261a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131314;
+      --surface: #1e1f20;
+      --text: #e3e3e3;
+      --muted: #c4c7c5;
+      --line: #37393b;
+      --link: #a8c7fa;
+      --mark-bg: #5c4400;
+      --mark-fg: #ffe08b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2.1rem; line-height: 1.2; font-weight: 500; margin: 0 0 .5rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; font-weight: 500; margin: 2.75rem 0 .75rem; }
+  h3 { font-size: 1.05rem; font-weight: 600; margin: 1.5rem 0 .25rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--link); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  .meta { color: var(--muted); margin: 0 0 2rem; }
+  mark { background: var(--mark-bg); color: var(--mark-fg); padding: 0 .3em; border-radius: 3px; }
+  .summary {
+    background: var(--surface);
+    border-left: 4px solid var(--link);
+    border-radius: 0 12px 12px 0;
+    padding: 1.1rem 1.25rem .5rem;
+    margin: 0 0 1rem;
+  }
+  .summary h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
+  nav ol { columns: 2; column-gap: 2rem; padding-left: 1.25rem; margin: 0 0 1rem; color: var(--muted); }
+  nav li { margin-bottom: .2rem; }
+  .table-wrap { overflow-x: auto; margin: 0 0 1.25rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .65rem .75rem; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); border-bottom-width: 2px; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+  @media (max-width: 34rem) {
+    h1 { font-size: 1.75rem; }
+    nav ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Time Key (Android app, <code>com.timekey</code>) &middot; Effective 8 December 2026</p>
+
+<div class="summary">
+  <h2>In short</h2>
+  <ul>
+    <li>Time Key locks the apps you choose behind a password built from your phone's clock. It has no accounts.</li>
+    <li>Your settings, Secret Code, security answer, photos and wallpaper stay on your phone.</li>
+    <li>The Accessibility service sees only the name of the app that just opened. It never reads messages, screen content or anything you type.</li>
+    <li>The lock works offline. The internet is used only for ads and usage statistics, which are described below.</li>
+  </ul>
+</div>
+
+<nav aria-label="Contents">
+  <ol>
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#local">What stays on your phone</a></li>
+    <li><a href="#accessibility">Accessibility service</a></li>
+    <li><a href="#camera">Camera and photos</a></li>
+    <li><a href="#ads">Ads</a></li>
+    <li><a href="#analytics">Usage statistics</a></li>
+    <li><a href="#permissions">Permissions</a></li>
+    <li><a href="#sharing">Sharing</a></li>
+    <li><a href="#retention">Keeping and deleting data</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#rights">Your choices and rights</a></li>
+    <li><a href="#changes">Changes</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
+
+<h2 id="who">1. Who we are</h2>
+<p>Time Key is published by <mark>[Your name or company]</mark> ("we", "us"). This policy explains what information the app handles and why. If you have questions, write to <mark>[your-email@example.com]</mark>.</p>
+
+<h2 id="local">2. What stays on your phone</h2>
+<p>Time Key has no account, no sign-in and no server of its own. The following is created and kept only on your device:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Information</th><th>How it is kept</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>List of apps you chose to protect</td><td>Stored in the app's private storage</td><td>To know which apps to lock</td></tr>
+    <tr><td>Password mode and re-lock choice</td><td>Stored in the app's private storage</td><td>To build and check your password</td></tr>
+    <tr><td>Secret Code</td><td>Encrypted with a key held in the Android Keystore. It cannot be viewed later.</td><td>To build your password</td></tr>
+    <tr><td>Security question and answer</td><td>The question is stored as text. The answer is stored only as a salted hash.</td><td>To let you reset a forgotten password</td></tr>
+    <tr><td>Intruder photos (optional)</td><td>Saved as files in the app's private storage</td><td>To show you who tried a wrong password</td></tr>
+    <tr><td>Lock screen wallpaper (optional)</td><td>A resized copy of the photo you picked, in private storage</td><td>To show behind the password screen</td></tr>
+    <tr><td>Failed-attempt counters</td><td>Stored in the app's private storage</td><td>To slow down repeated guessing</td></tr>
+  </tbody>
+</table>
+</div>
+<p>The password is worked out and checked on your phone, using the time when you press OK. It is never sent anywhere.</p>
+
+<h2 id="accessibility">3. Accessibility service</h2>
+<p>Time Key uses Android's Accessibility service for one purpose: to notice which app has just come to the front, so it can show the password screen before that app is used. This is the core feature of the app.</p>
+<ul>
+  <li><strong>What it accesses:</strong> only the package name of the app that opened (for example, that a messaging app opened). It is compared with your protected list on the phone.</li>
+  <li><strong>What it does not do:</strong> it does not read messages, screen content, contacts, passwords or anything you type in other apps, and it does not perform actions for you in other apps.</li>
+  <li><strong>What it shares:</strong> nothing. The package names it sees are not stored, sent to us, or passed to the ad or analytics services described below.</li>
+  <li><strong>Your control:</strong> you turn the service on yourself in Android Settings, after agreeing to a disclosure inside the app. You can turn it off at any time there. Without it, Time Key cannot lock your apps.</li>
+</ul>
+
+<h2 id="camera">4. Camera and photos</h2>
+<p>If you turn on "Photo after wrong password", the app asks for camera permission and takes one photo with the front camera after a wrong password is entered. These photos stay on your phone, you can view and delete them in the app, and they are never uploaded. You can turn the feature off at any time. Use it only on your own phone and in line with the law where you live.</p>
+
+<h2 id="ads">5. Ads</h2>
+<p>The password screen can show banner ads from Google AdMob. To choose and deliver ads and to measure them, Google may collect and use information such as your device's advertising ID, IP address, approximate location derived from it, device and app details, and how ads are interacted with. Time Key does not tell the ad service which app you are unlocking and does not use keywords or personal details to target ads.</p>
+<ul>
+  <li><strong>Consent:</strong> where the law requires it (for example in the European Economic Area and the United Kingdom), you are asked for consent before ads are requested. You can change your choice later where the app shows an ad privacy option.</li>
+  <li><strong>Your control:</strong> you can reset or delete your advertising ID and opt out of ad personalization in your phone's settings (usually under Google, Ads).</li>
+  <li><strong>More information:</strong> see <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+</ul>
+
+<h2 id="analytics">6. Usage statistics</h2>
+<p>We use Google Firebase Analytics to understand, in aggregate, how the app is used and to find problems. It may collect an app instance identifier, device and operating-system details, the app version, and general in-app events. It does not receive your Secret Code, your password, your security answer, your photos, the list of apps you protect, or the names of the apps you unlock. Analytics are subject to the same consent and advertising-ID controls described in section 5. Read more in <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+
+<h2 id="permissions">7. Permissions</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Permission</th><th>Needed for</th><th>Required?</th></tr></thead>
+  <tbody>
+    <tr><td>Accessibility service</td><td>Detecting which app opened so it can be locked</td><td>Yes, for locking</td></tr>
+    <tr><td>Camera</td><td>The optional photo after a wrong password</td><td>No</td></tr>
+    <tr><td>Notifications</td><td>Warning you if protection stops</td><td>No</td></tr>
+    <tr><td>Internet and network state</td><td>Loading ads and sending usage statistics. The lock itself does not need them.</td><td>No for locking</td></tr>
+    <tr><td>Run at start-up</td><td>Checking that protection is on after your phone restarts</td><td>Yes, for reliable protection</td></tr>
+    <tr><td>Advertising ID</td><td>Ads and usage statistics (see sections 5 and 6)</td><td>No. You can reset or remove it in Android settings.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Time Key lists your installed launchable apps on the phone so you can pick which to protect. That list is not sent anywhere.</p>
+
+<h2 id="sharing">8. Sharing</h2>
+<p>We do not sell your personal information. Information is shared only with Google, as a service provider, for the ads and usage statistics described above, and where we are required to by law. We do not share the contents of your phone with anyone.</p>
+
+<h2 id="retention">9. Keeping and deleting data</h2>
+<p>The information in section 2 stays on your phone until you remove it. You can delete intruder photos and the wallpaper inside the app, and you can remove everything by clearing the app's data (Android Settings, Apps, Time Key, Storage, Clear data) or by uninstalling the app. If you forget both your Secret Code and your security answer, clearing the app's data is the only way to start over.</p>
+<p>Data held by Google for ads and analytics is kept under Google's own policies. To ask for it to be deleted, use your Google account's privacy controls.</p>
+
+<h2 id="security">10. Security</h2>
+<p>The Secret Code is encrypted with a key that is kept in the Android Keystore, and the security answer is stored only as a salted hash. The password screen hides its contents from screenshots and screen recordings in release builds. No app lock can stop someone who can uninstall the app, force-stop it, use Safe Mode, root access or debugging tools, or when Android turns the Accessibility service off. Time Key is meant to deter casual access to your apps.</p>
+
+<h2 id="children">11. Children</h2>
+<p>Time Key is not directed at children under 13 (or under 16 where a higher age applies), and we do not knowingly collect personal information from them. If you believe a child has provided information through ads or analytics, contact us at the address below.</p>
+
+<h2 id="rights">12. Your choices and rights</h2>
+<p>Depending on where you live (for example under the GDPR, the UK GDPR or the California Consumer Privacy Act), you may have the right to know what information is processed about you, to have it corrected or deleted, to object to or restrict some uses, and to withdraw consent at any time. Because Time Key keeps your information on your own phone, you can exercise most of these yourself in the app and in Android settings. For information held by Google, use Google's privacy controls. For anything else, contact us and we will respond within a reasonable time. You may also complain to your local data protection authority.</p>
+
+<h2 id="changes">13. Changes</h2>
+<p>We may update this policy when the app changes. The date at the top shows the latest version. If a change is significant we will tell you in the app.</p>
+
+<h2 id="contact">14. Contact</h2>
+<p><mark>[Your name or company]</mark><br>
+Email: <mark>[your-email@example.com]</mark><br>
+Website: <mark>[https://your-website.example]</mark></p>
+
+<footer>&copy; 2026 <mark>[Your name or company]</mark>. All rights reserved.</footer>
+
+</main>
+</body>
+</html>
